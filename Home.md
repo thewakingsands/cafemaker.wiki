@@ -1,1 +1,1 @@
-Welcome to the cafemaker wiki!
+* [当前支持功能](Features)
