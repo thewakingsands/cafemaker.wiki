@@ -2,6 +2,8 @@
 
 **本项目已不再维护，请使用 <https://github.com/thewakingsands/boilmaster> 替代。**
 
+------
+
 (English version below)
 
 欢迎使用 CafeMaker ！
