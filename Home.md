@@ -1,6 +1,10 @@
 **THIS PROJECT IS NO LONGER MAINTAINED. CHECK <https://github.com/thewakingsands/boilmaster> FOR ALTERNATIVE.**
 
+We maintain an instance of Boilmaster at <https://xivapi-v2.xivcdn.com>, you can check the [migration document](https://xivapi-v2.xivcdn.com/en/docs/migrate/).
+
 **本项目已不再维护，请使用 <https://github.com/thewakingsands/boilmaster> 替代。**
+
+我们在 <https://xivapi-v2.xivcdn.com> 维护了一个 Boilmaster 实例，你可以查阅[迁移指南](https://xivapi-v2.xivcdn.com/en/docs/migrate/)。
 
 ------
 
